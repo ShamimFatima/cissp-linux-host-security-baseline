@@ -1,0 +1,7 @@
+Trivy container image security assessment
+
+Target: bkimminich/juice-shop:v15.3.0
+Assessment: Completed successfully.
+The scanner reported that the image uses Debian 11.8, an unsupported
+OS version. The raw scanner report is intentionally excluded because
+it contains a private-key detection and may expose sensitive material.

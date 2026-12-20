@@ -1,0 +1,14 @@
+# Private keys and secrets
+*.key
+*.pem
+*.env
+*.enc
+*.p12
+*.pfx
+gpg-batch
+*.bak
+
+# Local and sensitive files
+.gnupg/
+*.log
+oscap-arf.xml

@@ -1,0 +1,3 @@
+OpenSCAP CIS Level 1 Server
+PASS: 174
+FAIL: 135
